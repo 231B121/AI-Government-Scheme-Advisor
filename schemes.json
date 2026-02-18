@@ -1,0 +1,173 @@
+{
+  "health": [
+    {
+      "name": "Ayushman Bharat Yojana (PM-JAY)",
+      "description": "Free treatment up to ₹5 lakh per family per year.",
+      "income_limit": 300000,
+      "documents": ["Aadhaar Card", "Ration Card", "Residence Proof"],
+      "official_link": "https://pmjay.gov.in/"
+    },
+    {
+      "name": "Janani Suraksha Yojana",
+      "description": "Financial support for pregnant women for safe delivery.",
+      "income_limit": 200000,
+      "documents": ["Aadhaar Card", "Bank Passbook", "Pregnancy Registration Proof"],
+      "official_link": "https://nhm.gov.in/"
+    },
+    {
+      "name": "Rashtriya Swasthya Bima Yojana",
+      "description": "Health insurance scheme for BPL families.",
+      "income_limit": 150000,
+      "documents": ["BPL Card", "Aadhaar Card"],
+      "official_link": "https://labour.gov.in/"
+    },
+    {
+      "name": "Pradhan Mantri Matru Vandana Yojana",
+      "description": "Maternity benefit of ₹5000 for first child.",
+      "income_limit": 250000,
+      "documents": ["Aadhaar Card", "Bank Account", "Pregnancy Proof"],
+      "official_link": "https://wcd.nic.in/"
+    }
+  ],
+
+  "women": [
+    {
+      "name": "Beti Bachao Beti Padhao",
+      "description": "Scheme to promote girl child education.",
+      "income_limit": 500000,
+      "documents": ["Birth Certificate", "Aadhaar Card"],
+      "official_link": "https://wcd.nic.in/"
+    },
+    {
+      "name": "Sukanya Samriddhi Yojana",
+      "description": "Savings scheme for girl child.",
+      "income_limit": 1000000,
+      "documents": ["Birth Certificate", "Parent Aadhaar"],
+      "official_link": "https://indiapost.gov.in/"
+    },
+    {
+      "name": "Ujjwala Yojana",
+      "description": "Free LPG connection for BPL women.",
+      "income_limit": 200000,
+      "documents": ["BPL Card", "Aadhaar Card"],
+      "official_link": "https://pmuy.gov.in/"
+    },
+    {
+      "name": "Mahila Shakti Kendra",
+      "description": "Empowerment support scheme for rural women.",
+      "income_limit": 300000,
+      "documents": ["Aadhaar Card", "Residence Proof"],
+      "official_link": "https://wcd.nic.in/"
+    }
+  ],
+
+  "education": [
+    {
+      "name": "National Scholarship Portal (NSP)",
+      "description": "Scholarship for eligible students.",
+      "income_limit": 250000,
+      "documents": ["Income Certificate", "Caste Certificate"],
+      "official_link": "https://scholarships.gov.in/"
+    },
+    {
+      "name": "PM Scholarship Scheme",
+      "description": "Scholarship for dependent wards of ex-servicemen.",
+      "income_limit": 800000,
+      "documents": ["Income Certificate", "Service Certificate"],
+      "official_link": "https://ksb.gov.in/"
+    },
+    {
+      "name": "Post Matric Scholarship for SC/ST",
+      "description": "Scholarship for SC/ST students.",
+      "income_limit": 250000,
+      "documents": ["Caste Certificate", "Income Certificate"],
+      "official_link": "https://scholarships.gov.in/"
+    },
+    {
+      "name": "AICTE Pragati Scholarship",
+      "description": "Scholarship for girl students in technical education.",
+      "income_limit": 800000,
+      "documents": ["Admission Proof", "Income Certificate"],
+      "official_link": "https://aicte-india.org/"
+    }
+  ],
+
+  "farmer": [
+    {
+      "name": "PM Kisan Samman Nidhi",
+      "description": "₹6000 per year financial assistance.",
+      "income_limit": 1000000,
+      "documents": ["Aadhaar Card", "Land Records"],
+      "official_link": "https://pmkisan.gov.in/"
+    },
+    {
+      "name": "PM Fasal Bima Yojana",
+      "description": "Crop insurance scheme.",
+      "income_limit": 1000000,
+      "documents": ["Land Records", "Aadhaar Card"],
+      "official_link": "https://pmfby.gov.in/"
+    },
+    {
+      "name": "Soil Health Card Scheme",
+      "description": "Provides soil testing and recommendations.",
+      "income_limit": 1000000,
+      "documents": ["Land Documents"],
+      "official_link": "https://soilhealth.dac.gov.in/"
+    },
+    {
+      "name": "Kisan Credit Card",
+      "description": "Short-term credit for farmers.",
+      "income_limit": 1000000,
+      "documents": ["Land Records", "Bank Account"],
+      "official_link": "https://rbi.org.in/"
+    }
+  ],
+
+  "housing": [
+    {
+      "name": "Pradhan Mantri Awas Yojana (PMAY)",
+      "description": "Subsidy for affordable housing.",
+      "income_limit": 600000,
+      "documents": ["Aadhaar Card", "Income Certificate"],
+      "official_link": "https://pmaymis.gov.in/"
+    },
+    {
+      "name": "PM Gramin Awas Yojana",
+      "description": "Housing support for rural poor.",
+      "income_limit": 300000,
+      "documents": ["BPL Card", "Aadhaar Card"],
+      "official_link": "https://pmayg.nic.in/"
+    }
+  ],
+
+  "employment": [
+    {
+      "name": "MGNREGA",
+      "description": "100 days guaranteed wage employment.",
+      "income_limit": 500000,
+      "documents": ["Job Card", "Aadhaar Card"],
+      "official_link": "https://nrega.nic.in/"
+    },
+    {
+      "name": "PM Rozgar Yojana",
+      "description": "Financial support for self-employment.",
+      "income_limit": 1000000,
+      "documents": ["Aadhaar Card", "Business Plan"],
+      "official_link": "https://msme.gov.in/"
+    },
+    {
+      "name": "Startup India Scheme",
+      "description": "Support for startups and entrepreneurs.",
+      "income_limit": 2000000,
+      "documents": ["Business Registration", "PAN Card"],
+      "official_link": "https://startupindia.gov.in/"
+    },
+    {
+      "name": "Stand-Up India Scheme",
+      "description": "Loans for SC/ST and women entrepreneurs.",
+      "income_limit": 2000000,
+      "documents": ["Caste Certificate", "Business Plan"],
+      "official_link": "https://standupmitra.in/"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+[
+  {"text": "mujhe free ilaj chahiye", "label": "health"},
+  {"text": "hospital treatment scheme", "label": "health"},
+  {"text": "health insurance for poor", "label": "health"},
+  {"text": "pregnancy financial help", "label": "health"},
+  {"text": "delivery yojana", "label": "health"},
+
+  {"text": "kisan ke liye paisa", "label": "farmer"},
+  {"text": "farmer subsidy", "label": "farmer"},
+  {"text": "crop insurance", "label": "farmer"},
+  {"text": "pm kisan yojana", "label": "farmer"},
+  {"text": "agriculture loan", "label": "farmer"},
+
+  {"text": "student scholarship", "label": "education"},
+  {"text": "padhai ke liye paisa", "label": "education"},
+  {"text": "college scholarship scheme", "label": "education"},
+  {"text": "education loan help", "label": "education"},
+
+  {"text": "ghar banane ke liye paisa", "label": "housing"},
+  {"text": "home subsidy", "label": "housing"},
+  {"text": "awas yojana", "label": "housing"},
+  {"text": "rural housing scheme", "label": "housing"},
+
+  {"text": "mahila ke liye yojana", "label": "women"},
+  {"text": "ladkiyon ki scheme", "label": "women"},
+  {"text": "girl child saving scheme", "label": "women"},
+  {"text": "women empowerment scheme", "label": "women"},
+
+  {"text": "job chahiye", "label": "employment"},
+  {"text": "rozgar yojana", "label": "employment"},
+  {"text": "employment scheme", "label": "employment"},
+  {"text": "startup support", "label": "employment"}
+]
